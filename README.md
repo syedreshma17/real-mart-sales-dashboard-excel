@@ -1,2 +1,17 @@
 # real-mart-sales-dashboard-excel
-This project presents an interactive Excel dashboard analyzing Real Mart sales data. It includes insights on total sales, profit, orders, customer ratings, and trends across cities and branches using pivot tables, charts, and slicers to support data-driven business decisions.
+# Excel Sales Dashboard
+This project showcases an interactive Excel dashboard built to analyze sales performance.
+## Key Insights
+Total Sales: ₹6.59M+
+Total Profit: ₹31K+
+Total Orders: 2000+
+Average Rating: 7.2
+##  Features
+Product-wise analysis
+City-wise performance
+Time-based trends
+Payment method insights
+##  Tools Used
+Microsoft Excel
+##  File
+Download the Excel file to explore the dashboard.
